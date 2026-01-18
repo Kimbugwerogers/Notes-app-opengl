@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Text-app/Text-app.vcxproj" Id="fc9ab494-5f7a-4836-8241-34ad30efe0b6" />
+</Solution>
